@@ -184,6 +184,6 @@ const initializeSmoothScroll = () => {
 
 (() => {
     initializeCategoryList();
-    initializeHero();
     initializeSmoothScroll();
+    initializeHero();
 })();
