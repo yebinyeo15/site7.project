@@ -111,7 +111,79 @@ const initializeHero = () => {
     updateTopButton();
 };
 
+const initializeSmoothScroll = () => {
+    const prefersReducedMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)',
+    ).matches;
+
+    if (prefersReducedMotion) return;
+
+    let currentPosition = window.scrollY;
+    let targetPosition = window.scrollY;
+    let animationFrame = null;
+
+    const getMaximumScroll = () =>
+        Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+
+    const stopAnimation = () => {
+        if (animationFrame !== null) {
+            window.cancelAnimationFrame(animationFrame);
+            animationFrame = null;
+        }
+
+        currentPosition = window.scrollY;
+        targetPosition = window.scrollY;
+    };
+
+    const animateScroll = () => {
+        currentPosition += (targetPosition - currentPosition) * 0.12;
+
+        if (Math.abs(targetPosition - currentPosition) < 0.5) {
+            currentPosition = targetPosition;
+            window.scrollTo(0, currentPosition);
+            animationFrame = null;
+            return;
+        }
+
+        window.scrollTo(0, currentPosition);
+        animationFrame = window.requestAnimationFrame(animateScroll);
+    };
+
+    const handleWheel = (event) => {
+        const isHorizontalScroll = Math.abs(event.deltaX) > Math.abs(event.deltaY);
+
+        if (event.ctrlKey || isHorizontalScroll) return;
+
+        event.preventDefault();
+
+        const deltaMultiplier =
+            event.deltaMode === WheelEvent.DOM_DELTA_LINE
+                ? 16
+                : event.deltaMode === WheelEvent.DOM_DELTA_PAGE
+                  ? window.innerHeight
+                  : 1;
+
+        targetPosition = Math.min(
+            getMaximumScroll(),
+            Math.max(0, targetPosition + event.deltaY * deltaMultiplier),
+        );
+
+        if (animationFrame === null) {
+            currentPosition = window.scrollY;
+            animationFrame = window.requestAnimationFrame(animateScroll);
+        }
+    };
+
+    window.addEventListener('wheel', handleWheel, { passive: false });
+    window.addEventListener('resize', () => {
+        targetPosition = Math.min(targetPosition, getMaximumScroll());
+    });
+    window.addEventListener('keydown', stopAnimation);
+    window.addEventListener('pointerdown', stopAnimation);
+};
+
 (() => {
     initializeCategoryList();
     initializeHero();
+    initializeSmoothScroll();
 })();
