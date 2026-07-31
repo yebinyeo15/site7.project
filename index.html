@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>동대문엽기떡볶이</title>
+        <link rel="icon" href="images/logo-m1.png" type="image/png" />
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="css/main.css" />
+    </head>
+    <body>
+        <p id="skipNav"><a href="#content">본문 바로가기</a></p>
+        <div id="wrap">
+            <header id="header" class="site-header">
+                <div class="inner">
+                    <div class="site-header__left">
+                        <button
+                            type="button"
+                            class="site-header__menu-trigger"
+                            aria-label="메뉴 열기"
+                        >
+                            <img
+                                src="images/header-menu-dark.svg"
+                                alt=""
+                                class="site-header__menu-icon"
+                                width="13"
+                                height="12"
+                            />
+                            <span class="site-header__menu-label">MENU</span>
+                        </button>
+                        <h1 class="site-header__logo">
+                            <a href="#" class="site-header__logo-link">
+                                <img
+                                    src="images/logo-m1.png"
+                                    alt="동대문엽기떡볶이"
+                                    width="164"
+                                    height="29"
+                                />
+                            </a>
+                        </h1>
+                    </div>
+                    <nav class="site-header__actions" aria-label="사용자 메뉴">
+                        <ul class="site-header__actions-list">
+                            <li class="site-header__actions-item">
+                                <button type="button" class="site-header__action">로그인</button>
+                            </li>
+                            <li class="site-header__actions-item">
+                                <button type="button" class="site-header__action">회원가입</button>
+                            </li>
+                            <li class="site-header__actions-item">
+                                <button type="button" class="site-header__action">쿠폰확인</button>
+                            </li>
+                            <li class="site-header__actions-item">
+                                <button
+                                    type="button"
+                                    class="site-header__icon-button"
+                                    aria-label="언어 변경"
+                                >
+                                    <img
+                                        src="images/icon-language.svg"
+                                        alt=""
+                                        width="24"
+                                        height="24"
+                                    />
+                                </button>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+
+            <nav class="category-nav" aria-label="주요 카테고리">
+                <div class="category-nav__inner">
+                    <ul class="list-component list-component--default" data-variant="default">
+                        <li
+                            class="list-component__item list-component__item--hot"
+                            data-state="default"
+                            data-list-variant="list-핫시즈너"
+                        >
+                            <a href="#" class="list-component__link">
+                                <span class="list-component__icon list-component__icon--hot">
+                                    <img
+                                        src="images/category-hot-seasoner.svg"
+                                        data-active-src="images/category-hot-seasoner-active.svg"
+                                        alt=""
+                                        width="37"
+                                        height="49"
+                                    />
+                                </span>
+                                <span class="list-component__label">핫시즈너</span>
+                            </a>
+                        </li>
+                        <li class="list-component__divider" aria-hidden="true">
+                            <img src="images/category-divider.svg" alt="" width="55" height="1" />
+                        </li>
+                        <li
+                            class="list-component__item list-component__item--menu"
+                            data-state="default"
+                            data-list-variant="list-메뉴안내"
+                        >
+                            <a href="#" class="list-component__link">
+                                <span class="list-component__icon list-component__icon--menu">
+                                    <img
+                                        src="images/category-menu.svg"
+                                        data-active-src="images/category-menu-active.svg"
+                                        alt=""
+                                        width="48"
+                                        height="49"
+                                    />
+                                </span>
+                                <span class="list-component__label">메뉴안내</span>
+                            </a>
+                        </li>
+                        <li class="list-component__divider" aria-hidden="true">
+                            <img src="images/category-divider.svg" alt="" width="55" height="1" />
+                        </li>
+                        <li
+                            class="list-component__item list-component__item--event"
+                            data-state="default"
+                            data-list-variant="list-이벤트안내"
+                        >
+                            <a href="#" class="list-component__link">
+                                <span class="list-component__icon list-component__icon--event">
+                                    <img
+                                        src="images/category-event.svg"
+                                        data-active-src="images/category-event-active.svg"
+                                        alt=""
+                                        width="64"
+                                        height="49"
+                                    />
+                                </span>
+                                <span class="list-component__label">이벤트안내</span>
+                            </a>
+                        </li>
+                        <li class="list-component__divider" aria-hidden="true">
+                            <img src="images/category-divider.svg" alt="" width="55" height="1" />
+                        </li>
+                        <li
+                            class="list-component__item list-component__item--store"
+                            data-state="default"
+                            data-list-variant="list-매장찾기"
+                        >
+                            <a href="#" class="list-component__link">
+                                <span class="list-component__icon list-component__icon--store">
+                                    <img
+                                        src="images/category-store.svg"
+                                        data-active-src="images/category-store-active.svg"
+                                        alt=""
+                                        width="40"
+                                        height="46"
+                                    />
+                                </span>
+                                <span class="list-component__label">매장찾기</span>
+                            </a>
+                        </li>
+                        <li class="list-component__divider" aria-hidden="true">
+                            <img src="images/category-divider.svg" alt="" width="55" height="1" />
+                        </li>
+                        <li
+                            class="list-component__item list-component__item--gift"
+                            data-state="default"
+                            data-list-variant="list-상품권"
+                        >
+                            <a href="#" class="list-component__link">
+                                <span class="list-component__icon list-component__icon--gift">
+                                    <img
+                                        src="images/category-gift-card.svg"
+                                        data-active-src="images/category-gift-card-active.svg"
+                                        alt=""
+                                        width="48"
+                                        height="33"
+                                    />
+                                </span>
+                                <span class="list-component__label">상품권</span>
+                            </a>
+                        </li>
+                        <li class="list-component__divider" aria-hidden="true">
+                            <img src="images/category-divider.svg" alt="" width="55" height="1" />
+                        </li>
+                        <li
+                            class="list-component__item list-component__item--customer"
+                            data-state="default"
+                            data-list-variant="list-고객안내"
+                        >
+                            <a href="#" class="list-component__link">
+                                <span class="list-component__icon list-component__icon--customer">
+                                    <img
+                                        src="images/category-customer.svg"
+                                        data-active-src="images/category-customer-active.svg"
+                                        alt=""
+                                        width="46"
+                                        height="49"
+                                    />
+                                </span>
+                                <span class="list-component__label">고객안내</span>
+                            </a>
+                        </li>
+                        <li class="list-component__divider" aria-hidden="true">
+                            <img src="images/category-divider.svg" alt="" width="55" height="1" />
+                        </li>
+                        <li
+                            class="list-component__item list-component__item--franchise"
+                            data-state="default"
+                            data-list-variant="list-가맹문의"
+                        >
+                            <a href="#" class="list-component__link">
+                                <span class="list-component__icon list-component__icon--franchise">
+                                    <img
+                                        src="images/category-franchise.svg"
+                                        data-active-src="images/category-franchise-active.svg"
+                                        alt=""
+                                        width="46"
+                                        height="49"
+                                    />
+                                </span>
+                                <span class="list-component__label">가맹문의</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <section id="hero" class="hero" aria-labelledby="hero-title">
+                <div class="hero__swiper swiper">
+                    <ul class="hero__slides swiper-wrapper">
+                        <li class="hero__slide swiper-slide">
+                            <img
+                                src="images/hero-01.png"
+                                alt="동대문엽기떡볶이 시그니처 메뉴가 차려진 테이블"
+                                class="hero__image"
+                                width="3840"
+                                height="1696"
+                            />
+                        </li>
+                        <li class="hero__slide hero__slide--visual2 swiper-slide">
+                            <img
+                                src="images/hero-02.png"
+                                alt="학생들이 엽기떡볶이를 함께 즐기는 모습"
+                                class="hero__image"
+                                width="1536"
+                                height="1024"
+                            />
+                        </li>
+                        <li class="hero__slide hero__slide--visual3 swiper-slide">
+                            <img
+                                src="images/hero-03.png"
+                                alt="동대문엽기떡볶이 팝업 매장 앞에 줄을 선 사람들"
+                                class="hero__image"
+                                width="1536"
+                                height="1024"
+                            />
+                        </li>
+                        <li class="hero__slide hero__slide--visual4 swiper-slide">
+                            <img
+                                src="images/hero-04.png"
+                                alt="네 가지 엽기떡볶이 메뉴가 차려진 테이블"
+                                class="hero__image"
+                                width="1536"
+                                height="1024"
+                            />
+                        </li>
+                    </ul>
+
+                    <div class="hero__content">
+                        <div class="hero__text">
+                            <p class="hero__eyebrow">Since 2002 · The Original Spicy Taste</p>
+                            <div class="hero__headline">
+                                <h2 id="hero-title" class="hero__title">
+                                    Spicy Flavor.<br />
+                                    Every Bowl Becomes a Favorite.
+                                </h2>
+                                <p class="hero__description">
+                                    매일 생각나는 매운맛, 동대문 엽기떡볶이의 시그니처 한그릇
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero__pagination swiper-pagination" aria-label="슬라이드 위치"></div>
+
+                    <button
+                        type="button"
+                        class="hero__nav hero__nav--prev"
+                        aria-label="이전 슬라이드"
+                    >
+                        <img src="images/hero-arrow-prev.svg" alt="" width="57" height="57" />
+                    </button>
+                    <button
+                        type="button"
+                        class="hero__nav hero__nav--next"
+                        aria-label="다음 슬라이드"
+                    >
+                        <img src="images/hero-arrow-next.svg" alt="" width="57" height="57" />
+                    </button>
+
+                    <button
+                        type="button"
+                        class="hero__top-button"
+                        aria-label="페이지 상단으로 이동"
+                    >
+                        <img src="images/hero-top-arrow.svg" alt="" width="13" height="22" />
+                        <span>TOP</span>
+                    </button>
+                </div>
+            </section>
+            <section class="graphic-section" aria-labelledby="graphic-title">
+                <div class="inner">
+                    <h2 id="graphic-title" class="sr-only">동대문엽기떡볶이 브랜드 그래픽</h2>
+                    <figure class="graphic">
+                        <div class="graphic__canvas" aria-hidden="true">
+                            <img src="images/graphic-spark.svg" alt="" class="graphic__spark" width="132" height="48" />
+                            <span class="graphic__badge graphic__badge--hot">HOT</span>
+                            <img src="images/graphic-flower.svg" alt="" class="graphic__flower" width="50" height="51" />
+                            <span class="graphic__badge graphic__badge--yummy">YUMMY!</span>
+
+                            <span class="graphic__face">
+                                <img src="images/graphic-face-left.svg" alt="" class="graphic__face-half graphic__face-half--left" />
+                                <img src="images/graphic-face-right.svg" alt="" class="graphic__face-half graphic__face-half--right" />
+                                <img src="images/graphic-face-eye-left.svg" alt="" class="graphic__face-eye graphic__face-eye--left" />
+                                <img src="images/graphic-face-eye-right.svg" alt="" class="graphic__face-eye graphic__face-eye--right" />
+                                <img src="images/graphic-face-mouth-left.svg" alt="" class="graphic__face-mouth graphic__face-mouth--left" />
+                                <img src="images/graphic-face-mouth-right.svg" alt="" class="graphic__face-mouth graphic__face-mouth--right" />
+                            </span>
+
+                            <span class="graphic__food-badge">
+                                <img src="images/graphic-food-badge.svg" alt="" width="216" height="76" />
+                                <span>FOOD</span>
+                            </span>
+
+                            <div class="graphic__marquee">
+                                <div class="graphic__headline">
+                                    <img src="images/graphic-spicy.svg" alt="" class="graphic__spicy" width="616" height="150" />
+                                    <img src="images/graphic-bike-left.svg" alt="" class="graphic__bike graphic__bike--left" width="43" height="43" />
+                                    <span class="graphic__menu-image">
+                                        <img src="images/graphic-menu.png" alt="" width="291" height="291" />
+                                    </span>
+                                    <img src="images/graphic-bike-right.svg" alt="" class="graphic__bike graphic__bike--right" width="43" height="43" />
+                                    <img src="images/graphic-tteokbokki.svg" alt="" class="graphic__tteokbokki" width="1327" height="150" />
+                                </div>
+                                <div class="graphic__headline">
+                                    <img src="images/graphic-spicy.svg" alt="" class="graphic__spicy" width="616" height="150" />
+                                    <img src="images/graphic-bike-left.svg" alt="" class="graphic__bike graphic__bike--left" width="43" height="43" />
+                                    <span class="graphic__menu-image">
+                                        <img src="images/graphic-menu.png" alt="" width="291" height="291" />
+                                    </span>
+                                    <img src="images/graphic-bike-right.svg" alt="" class="graphic__bike graphic__bike--right" width="43" height="43" />
+                                    <img src="images/graphic-tteokbokki.svg" alt="" class="graphic__tteokbokki" width="1327" height="150" />
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="sr-only">
+                            SPICY TTEOKBOKKI 문구와 엽기떡볶이 메뉴를 표현한 브랜드 그래픽
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+            <main class="main" id="content">
+                <div class="con con1">
+                    <div class="inner">
+                        <header class="con1__header">
+                            <h2 class="con1__title">대표메뉴</h2>
+                            <p class="con1__description">
+                                많은 사람들에게 사랑받는 엽기떡볶이의 대표 메뉴들을 확인해보세요.<br />
+                                기분에 따라 먹고싶은 맛들을 선택해보세요!
+                            </p>
+                        </header>
+
+                        <div class="con1__menu-heading">
+                            <h3>떡볶이 Menu</h3>
+                            <a href="#" class="con1__view-more">
+                                <img
+                                    src="images/con1-view-more.svg"
+                                    alt=""
+                                    width="20"
+                                    height="11"
+                                />
+                                <span>VIEW MORE</span>
+                            </a>
+                        </div>
+
+                        <ul class="menu-card-list">
+                            <li class="menu-card">
+                                <img
+                                    src="images/con1-menu-original.png"
+                                    alt="엽기메뉴"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">엽기메뉴</h4>
+                                    <p class="menu-card__price">
+                                        <strong>14000</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="menu-card">
+                                <img
+                                    src="images/con1-menu-rose.png"
+                                    alt="로제메뉴"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">로제메뉴</h4>
+                                    <p class="menu-card__price">
+                                        <strong>16000</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="menu-card">
+                                <img
+                                    src="images/con1-menu-mala.png"
+                                    alt="마라떡볶이"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">마라떡볶이</h4>
+                                    <p class="menu-card__price">
+                                        <strong>16000</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="menu-card">
+                                <img
+                                    src="images/con1-menu-mala-rose.png"
+                                    alt="마라로제떡볶이"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">마라로제떡볶이</h4>
+                                    <p class="menu-card__price">
+                                        <strong>18000</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="con con2">
+                    <div class="inner">
+                        <header class="con2__header">
+                            <h2 class="con2__title">세트메뉴</h2>
+                            <p class="con2__description">
+                                엽기떡볶이의 인기 메뉴와 사이드를 함께,<br />
+                                더 합리적인 가격으로 즐겨보세요.
+                            </p>
+                        </header>
+                        <div class="con2__menu-heading">
+                            <h3>떡볶이/닭발 Set Menu</h3>
+                            <a href="#" class="con2__view-more">
+                                <img
+                                    src="images/con2-view-more.svg"
+                                    alt=""
+                                    width="20"
+                                    height="11"
+                                />
+                                <span>VIEW MORE</span>
+                            </a>
+                        </div>
+                        <ul class="menu-card-list con2__card-list">
+                            <li class="menu-card">
+                                <img
+                                    src="images/con2-set-value.png"
+                                    alt="실속세트"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">실속세트</h4>
+                                    <p class="menu-card__price">
+                                        <strong>17500</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="menu-card">
+                                <img
+                                    src="images/con2-set-special.png"
+                                    alt="스페셜세트"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">스페셜세트</h4>
+                                    <p class="menu-card__price">
+                                        <strong>25000</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="menu-card">
+                                <img
+                                    src="images/con2-set-charcoal-chicken-feet.png"
+                                    alt="숯불닭발세트"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">숯불닭발세트</h4>
+                                    <p class="menu-card__price">
+                                        <strong>18500</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="menu-card">
+                                <img
+                                    src="images/con2-set-soup-chicken-feet.png"
+                                    alt="국물닭발세트"
+                                    class="menu-card__image"
+                                    width="335"
+                                    height="335"
+                                />
+                                <div class="menu-card__content">
+                                    <h4 class="menu-card__title">국물닭발세트</h4>
+                                    <p class="menu-card__price">
+                                        <strong>19500</strong><span>원</span>
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="con con3">
+                    <div class="inner">
+                        <img
+                            src="images/con3-brand-banner.png"
+                            alt="엽기떡볶이와 다양한 토핑이 담긴 네 개의 그릇"
+                            class="con3__background"
+                            width="1536"
+                            height="1024"
+                        />
+                        <div class="con3__overlay" aria-hidden="true"></div>
+                        <div class="con3__copy">
+                            <h2 class="con3__title">
+                                <strong>매콤한</strong> 한입, <strong>쫄깃한</strong> 식감,<br />
+                                그리고 <strong>함께 웃는 순간</strong>까지.
+                            </h2>
+                            <p class="con3__description">엽기떡볶이는 일상의 행복을 만듭니다.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="con con4">
+                    <div class="inner">
+                        <header class="con4__header">
+                            <div class="con4__heading">
+                                <h2 class="con4__title">엽포터즈의<br />이용후기</h2>
+                                <p class="con4__description">
+                                    엽기떡볶이와 함께한 고객님들의<br />
+                                    소중한 후기를 확인해보세요.
+                                </p>
+                            </div>
+                            <a href="#" class="con4__view-more">
+                                <img
+                                    src="images/con4-view-more-arrow.svg"
+                                    alt=""
+                                    width="20"
+                                    height="11"
+                                />
+                                <span>VIEW MORE</span>
+                            </a>
+                        </header>
+
+                        <div class="con4__gallery">
+                            <ul class="review-column review-column--left">
+                                <li class="review-card review-card--featured">
+                                    <article>
+                                        <div class="review-card__visual">
+                                            <img src="images/con4-review-01.png" alt="치즈가 올라간 엽기떡볶이" width="3072" height="4096" />
+                                            <span class="review-card__image-link">VIEW MORE</span>
+                                        </div>
+                                        <div class="review-card__content">
+                                            <p class="review-card__text">진짜 역시 국민 떡볶이 브랜드네요. 엽떡은 언제먹어도 맛있어요. 최고~!</p>
+                                            <p class="review-card__author">이*원</p>
+                                        </div>
+                                    </article>
+                                </li>
+                                <li class="review-card review-card--red">
+                                    <article>
+                                        <div class="review-card__visual">
+                                            <img src="images/con4-review-02.png" alt="엽기떡볶이 팝업스토어" width="600" height="400" />
+                                        </div>
+                                        <div class="review-card__content">
+                                            <p class="review-card__text">엽기떡볶이를 너무 좋아해서 성수동에 열린 팝업스토어도 갔다왔어요! 신선하네요 진짜 ㅋㅋㅋ</p>
+                                            <p class="review-card__author">이*오</p>
+                                        </div>
+                                    </article>
+                                </li>
+                                <li class="review-card review-card--red">
+                                    <article>
+                                        <div class="review-card__visual">
+                                            <img src="images/con4-review-03.png" alt="한강에서 즐기는 엽기떡볶이와 엽봉" width="800" height="1066" />
+                                        </div>
+                                        <div class="review-card__content">
+                                            <p class="review-card__text">여자친구랑 같이 엽떡에 엽봉 먹었어요! 역시 한강에서 먹는 배달음식은 엽떡이죠 ㅋㅋㅋㅋ</p>
+                                            <p class="review-card__author">변*현</p>
+                                        </div>
+                                    </article>
+                                </li>
+                                <li class="review-card review-card--red">
+                                    <article>
+                                        <div class="review-card__visual">
+                                            <img src="images/con4-review-04.png" alt="친구들과 함께한 라이딩" width="447" height="447" />
+                                        </div>
+                                        <div class="review-card__content">
+                                            <p class="review-card__text">외국인 친구들과 함께 라이딩 하는것도 즐겁네요~ 영어실력도 늘은듯 ~</p>
+                                            <p class="review-card__author">정*현</p>
+                                        </div>
+                                    </article>
+                                </li>
+                            </ul>
+
+                            <ul class="review-column review-column--right">
+                                <li class="review-card review-card--white">
+                                    <article>
+                                        <div class="review-card__visual">
+                                            <img src="images/con4-review-05.png" alt="매콤한 엽기 닭도리탕" width="1834" height="1835" />
+                                        </div>
+                                        <div class="review-card__content">
+                                            <p class="review-card__text">솔직히 엽기 닭도리탕 안먹으면 후회합니다. 너무 맛있어요 비싸도 맛있음 ㅋ</p>
+                                            <p class="review-card__author">여*빈</p>
+                                        </div>
+                                    </article>
+                                </li>
+                                <li class="review-card review-card--white">
+                                    <article>
+                                        <div class="review-card__visual">
+                                            <img src="images/con4-review-06.png" alt="치즈를 길게 늘여 먹는 엽기떡볶이" width="1179" height="896" />
+                                        </div>
+                                        <div class="review-card__content">
+                                            <p class="review-card__text">엽떡에 치즈 추가는 근본 아닌가요 평생 먹고싶어요 엽떡!</p>
+                                            <p class="review-card__author">김*아</p>
+                                        </div>
+                                    </article>
+                                </li>
+                                <li class="review-card review-card--red">
+                                    <article>
+                                        <div class="review-card__visual">
+                                            <img src="images/con4-review-07.png" alt="엽기떡볶이 서포터즈 활동" width="938" height="1251" />
+                                        </div>
+                                        <div class="review-card__content">
+                                            <p class="review-card__text">엽기 서포터즈까지 활동하고 있습니다! 역시 엽떡은 오리지널~</p>
+                                            <p class="review-card__author">유*석</p>
+                                        </div>
+                                    </article>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="con con5">
+                    <div class="inner">
+                        <h2 class="sr-only">동대문엽기떡볶이 브랜드 마키 그래픽</h2>
+                        <div class="con5__marquee" aria-hidden="true">
+                            <div class="con5__marquee-track">
+                                <p class="con5__wordmark">Dongdaemun Yeopgi Tteokbokk</p>
+                                <p class="con5__wordmark">Dongdaemun Yeopgi Tteokbokk</p>
+                            </div>
+                            <img
+                                src="images/con5-wave.svg"
+                                alt=""
+                                class="con5__graphic con5__graphic--wave"
+                                width="187"
+                                height="69"
+                            />
+                            <span class="con5__badge">
+                                <img
+                                    src="images/con5-happy-badge.svg"
+                                    alt=""
+                                    width="160"
+                                    height="73"
+                                />
+                                <span>HAPPY</span>
+                            </span>
+                            <img
+                                src="images/con5-blue-accent.svg"
+                                alt=""
+                                class="con5__graphic con5__graphic--blue"
+                                width="88"
+                                height="83"
+                            />
+                            <img
+                                src="images/con5-sun.svg"
+                                alt=""
+                                class="con5__graphic con5__graphic--sun"
+                                width="112"
+                                height="112"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer id="footer">
+                <img
+                    src="images/footer-background-dark.svg"
+                    alt=""
+                    class="footer__background"
+                    width="1920"
+                    height="431"
+                />
+                <div class="inner">
+                    <nav class="footer__menu" aria-label="푸터 메뉴">
+                        <ul>
+                            <li><a href="#">회사소개</a></li>
+                            <li class="footer__menu-divider" aria-hidden="true">
+                                <img src="images/footer-menu-divider-dark.svg" alt="" width="1" height="13" />
+                            </li>
+                            <li><a href="#">이용약관</a></li>
+                            <li class="footer__menu-divider" aria-hidden="true">
+                                <img src="images/footer-menu-divider-dark.svg" alt="" width="1" height="13" />
+                            </li>
+                            <li><a href="#">이메일무단수집거부</a></li>
+                            <li class="footer__menu-divider" aria-hidden="true">
+                                <img src="images/footer-menu-divider-dark.svg" alt="" width="1" height="13" />
+                            </li>
+                            <li><a href="#">개인정보처리방침</a></li>
+                        </ul>
+                    </nav>
+
+                    <img
+                        src="images/footer-divider-dark.svg"
+                        alt=""
+                        class="footer__divider"
+                        width="1480"
+                        height="1"
+                    />
+
+                    <div class="footer__content">
+                        <section class="footer__contact" aria-labelledby="footer-contact-title">
+                            <div>
+                                <h2 id="footer-contact-title">고객센터</h2>
+                                <a href="tel:02-2004-1015" class="footer__phone">02-2004-1015</a>
+                            </div>
+                            <div class="footer__buttons">
+                                <button type="button">자주 묻는 질문</button>
+                                <button type="button">Q&amp;A</button>
+                            </div>
+                        </section>
+
+                        <img
+                            src="images/footer-content-divider-dark.svg"
+                            alt=""
+                            class="footer__content-divider"
+                            width="1"
+                            height="210"
+                        />
+
+                        <section class="footer__notice" aria-labelledby="footer-notice-title">
+                            <div class="footer__notice-heading">
+                                <h2 id="footer-notice-title">공지사항</h2>
+                                <a href="#">more +</a>
+                            </div>
+                            <ul class="footer__notice-list">
+                                <li>
+                                    <a href="#">엽기떡볶이 신메뉴 공모전</a>
+                                    <time datetime="2026-08-15">2026.08.15</time>
+                                </li>
+                                <li>
+                                    <a href="#">엽떡앱 회원가입 및 이용절차 안내</a>
+                                    <time datetime="2026-08-13">2026.08.13</time>
+                                </li>
+                                <li>
+                                    <a href="#">엽기떡볶이 용기내 챌린지 안내</a>
+                                    <time datetime="2026-06-10">2026.06.10</time>
+                                </li>
+                            </ul>
+                            <p class="footer__copyright">
+                                CopyRight (주)엽기떡볶이. All Rights Reserved
+                            </p>
+                        </section>
+
+                        <img
+                            src="images/footer-content-divider-dark.svg"
+                            alt=""
+                            class="footer__content-divider"
+                            width="1"
+                            height="210"
+                        />
+
+                        <section class="footer__company" aria-labelledby="footer-company-title">
+                            <div class="footer__company-primary">
+                                <div class="footer__company-heading">
+                                    <h2 id="footer-company-title">(주)예빈예빈엽떡회사</h2>
+                                    <img src="images/footer-inline-divider-dark.svg" alt="" width="1" height="13" />
+                                    <p>대표이사 : 여예빈</p>
+                                </div>
+                                <address>
+                                    서울특별시 동작구 상도로 107 예빙예빙빌딩 9층(본사),<br />
+                                    지하1층(떡볶이센터)
+                                </address>
+                            </div>
+                            <div class="footer__company-secondary">
+                                <p>사업자등록번호 : 1234-567-8897</p>
+                                <div>
+                                    <a href="mailto:yeye@naver.com">E-mail : yeye@naver.com</a>
+                                    <img src="images/footer-inline-divider-dark.svg" alt="" width="1" height="13" />
+                                    <p>FAX: 02-2004-1015</p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <script src="js/swiper-bundle.min.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>
