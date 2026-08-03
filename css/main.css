@@ -1665,7 +1665,7 @@ button {
 
 .footer__phone {
     display: block;
-    color: var(--color-white);
+    color: #FF0000;
     font-size: 40px;
     font-weight: var(--font-weight-extrabold);
     line-height: 140%;
