@@ -182,8 +182,30 @@ const initializeSmoothScroll = () => {
     window.addEventListener('pointerdown', stopAnimation);
 };
 
+const initializeReviewRolling = () => {
+    const columns = document.querySelectorAll(
+        '.review-column--left, .review-column--right',
+    );
+
+    columns.forEach((column) => {
+        if (column.dataset.rollingInitialized === 'true') return;
+
+        const cards = [...column.children];
+
+        cards.forEach((card) => {
+            const clone = card.cloneNode(true);
+
+            clone.setAttribute('aria-hidden', 'true');
+            column.append(clone);
+        });
+
+        column.dataset.rollingInitialized = 'true';
+    });
+};
+
 (() => {
     initializeCategoryList();
     initializeSmoothScroll();
     initializeHero();
+    initializeReviewRolling();
 })();

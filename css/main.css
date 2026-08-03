@@ -883,13 +883,6 @@ button {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .graphic__marquee,
-    .con5__marquee-track {
-        animation: none;
-    }
-}
-
 .main .con1,
 .main .con2 {
     width: 100%;
@@ -1028,12 +1021,6 @@ button {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .menu-card__image {
-        transition: none;
-    }
-}
-
 .menu-card__content {
     display: flex;
     width: 100%;
@@ -1136,8 +1123,10 @@ button {
 }
 
 .main .con3 {
+    position: relative;
     width: 100%;
     height: 600px;
+    margin: 0;
     background-color: #000000;
 }
 
@@ -1150,10 +1139,10 @@ button {
 
 .con3__background {
     position: absolute;
-    inset: 0;
+    inset: -1px 0;
     display: block;
     width: 100%;
-    height: 100%;
+    height: calc(100% + 2px);
     object-fit: cover;
     transform: scaleX(-1);
 }
@@ -1202,8 +1191,10 @@ button {
 }
 
 .main .con4 {
+    position: relative;
     width: 100%;
     height: 1237px;
+    margin: -1px 0 0;
     background-color: #f3fbff;
 }
 
@@ -1297,10 +1288,50 @@ button {
 
 .review-column--left {
     padding-top: 163.51px;
+    animation: review-roll-down 28s linear infinite;
+}
+
+@keyframes review-roll-down {
+    from {
+        transform: translateY(-2588px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
 }
 
 .review-column--right {
-    transform: translateY(-180.49px);
+    animation: review-roll-up 21s linear infinite;
+}
+
+.review-column--left,
+.review-column--right {
+    will-change: transform;
+}
+
+@keyframes review-roll-up {
+    from {
+        transform: translateY(-180.49px);
+    }
+
+    to {
+        transform: translateY(-2121.49px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .graphic__marquee,
+    .con5__marquee-track,
+    .review-column--left,
+    .review-column--right {
+        animation: none;
+        will-change: auto;
+    }
+
+    .menu-card__image {
+        transition: none;
+    }
 }
 
 .review-card,
@@ -1339,32 +1370,20 @@ button {
     object-fit: cover;
 }
 
-.review-column--left .review-card:nth-child(1) .review-card__visual img {
-    position: absolute;
-    top: -3.91%;
-    left: 0;
-    height: 107.82%;
+.review-column--left .review-card:nth-child(4n + 1) .review-card__visual img {
+    object-position: center 46%;
 }
 
-.review-column--left .review-card:nth-child(2) .review-card__visual img {
-    position: absolute;
-    top: -4.76%;
-    left: -68.43%;
-    width: 185.5%;
+.review-column--left .review-card:nth-child(4n + 2) .review-card__visual img {
+    object-position: 75% center;
 }
 
-.review-column--left .review-card:nth-child(3) .review-card__visual img {
-    position: absolute;
-    top: -23.83%;
-    left: 0;
-    height: 107.75%;
+.review-column--left .review-card:nth-child(4n + 3) .review-card__visual img {
+    object-position: center 78%;
 }
 
-.review-column--left .review-card:nth-child(4) .review-card__visual img {
-    position: absolute;
-    top: -15.49%;
-    left: -16.75%;
-    width: 123.67%;
+.review-column--left .review-card:nth-child(4n + 4) .review-card__visual img {
+    object-position: center 65%;
 }
 
 .review-card--featured .review-card__visual::after {
@@ -2196,8 +2215,17 @@ button {
         display: contents;
     }
 
+    .review-column--left {
+        animation: none;
+    }
+
     .review-column--right {
+        animation: none;
         transform: none;
+    }
+
+    .review-card[aria-hidden='true'] {
+        display: none;
     }
 
     .review-card,
