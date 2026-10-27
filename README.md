@@ -64,7 +64,7 @@ HTML, CSS, JavaScript를 활용해 웹페이지를 구현하고 인터랙션 및
 https://yebinyeo15.github.io/site7.project/
 
 **Figma Design & Style Guide**  
-https://www.figma.com/design/x663q8Mj5VQejwiky02BDy?node-id=1-129
+https://www.figma.com/design/x663q8Mj5VQejwiky02BDy/%E2%99%A1%EC%97%BD%EB%96%A1%EC%9E%91%EC%97%85---%EC%98%88%EB%B9%88%E2%99%A1?node-id=1-129&t=G1dHaPC64tklDoQl-1
 
 ---
 
